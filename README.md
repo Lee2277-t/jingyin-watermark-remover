@@ -1,5 +1,7 @@
 # 净印 · 批量去水印工具
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/Lee2277-t/jingyin-watermark-remover?display_name=tag)](https://github.com/Lee2277-t/jingyin-watermark-remover/releases)
+
 [![QA](https://github.com/Lee2277-t/jingyin-watermark-remover/actions/workflows/qa.yml/badge.svg)](https://github.com/Lee2277-t/jingyin-watermark-remover/actions/workflows/qa.yml)
 
 在 Windows 上批量处理图片和视频水印。安装后通过浏览器操作，素材和成品留在本机。请选择自己拥有或获准处理的素材。
